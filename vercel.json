@@ -1,10 +1,4 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "cleanUrls": true,
-  "rewrites": [
-    {
-      "source": "/",
-      "destination": "/studio_legale_rizzi_v5.html"
-    }
-  ]
+  "cleanUrls": false
 }
